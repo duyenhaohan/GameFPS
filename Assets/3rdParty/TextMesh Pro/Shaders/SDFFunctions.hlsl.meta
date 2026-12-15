@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 96de908384869cd409c75efa351d5edf
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 272941
+  packageName: Simple FPS Multiplayer - Photon Fusion
+  packageVersion: 2.1.2
+  assetPath: Assets/3rdParty/TextMesh Pro/Shaders/SDFFunctions.hlsl
+  uploadId: 1048032
